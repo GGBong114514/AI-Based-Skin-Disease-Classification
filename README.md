@@ -5,6 +5,9 @@ This project implements a deep learning pipeline to classify dermatoscopic image
 
 The project prioritizes **sensitivity (recall)** for malignant cases to minimize missed diagnoses in a medical screening context.
 
+##  Statement of Contributions
+This project was completed individually by Chengyuan Liu. All components including data preprocessing, model implementation, hyperparameter tuning, evaluation, and Grad-CAM visualization were implemented by the author.
+
 ## Dataset Setup (Important!)
 Due to file size limits, the dataset is **not included** in this repository. Please follow these steps to set it up:
 
@@ -47,4 +50,5 @@ Due to file size limits, the dataset is **not included** in this repository. Ple
 ### 1. Train the Deep Learning Model
 Run the training script with the ResNet-18 architecture. This includes data augmentation and stratified splitting.
 ```bash
+
 python train.py --lr 0.001 --epochs 20 --batch_size 32 --model resnet18
